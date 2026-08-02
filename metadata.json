@@ -1,0 +1,8 @@
+{
+  "name": "Remix Progressão dos Lobinhos x Equivalência X Configurações",
+  "description": "Aplicativo para acompanhamento de progressão pessoal, especialidades, insígnias e geração de relatórios para Chefes e Akela da Alcateia do Ramo Lobinho.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
